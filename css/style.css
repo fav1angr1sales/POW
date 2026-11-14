@@ -1,0 +1,203 @@
+/* ==========================================================
+   Semillas del Putumayo - Hoja de estilos personalizada
+   Enfoque mobile-first: estilos base para celular y
+   @media (min-width) para pantallas más grandes.
+   ========================================================== */
+
+/* ---------- Variables de color (tema claro) ---------- */
+:root {
+  --verde-oscuro: #1b5e3b;
+  --verde: #2e8b57;
+  --verde-claro: #e6f4ea;
+  --amarillo: #f2b705;
+  --fondo: #ffffff;
+  --fondo-alt: #f6faf7;
+  --texto: #212529;
+  --tarjeta: #ffffff;
+  --borde: #dde5df;
+}
+
+/* ---------- Tema oscuro (se activa con data-theme="dark") ---------- */
+[data-theme="dark"] {
+  --verde-claro: #16301f;
+  --fondo: #121a15;
+  --fondo-alt: #18221c;
+  --texto: #e8efe9;
+  --tarjeta: #1d2a22;
+  --borde: #2c3d33;
+}
+
+/* ---------- Base ---------- */
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4 { font-weight: 700; }
+a { color: var(--verde); }
+section { padding: 3rem 0; }
+.bg-alt { background: var(--fondo-alt); }
+.text-verde { color: var(--verde) !important; }
+
+/* ---------- Navbar ---------- */
+.navbar-av {
+  background: var(--verde-oscuro);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.navbar-av .navbar-brand,
+.navbar-av .nav-link { color: #fff; }
+.navbar-av .nav-link { position: relative; }
+.navbar-av .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.5rem; right: 0.5rem; bottom: 2px;
+  height: 2px;
+  background: var(--amarillo);
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+.navbar-av .nav-link:hover::after,
+.navbar-av .nav-link.active::after { transform: scaleX(1); }
+
+/* ---------- Hero (portada) ---------- */
+.hero {
+  background: linear-gradient(135deg, rgba(27, 94, 59, 0.92), rgba(46, 139, 87, 0.8)),
+              repeating-linear-gradient(45deg, #1b5e3b 0 20px, #1f6a43 20px 40px);
+  color: #fff;
+  padding: 4rem 0;
+  text-align: center;
+}
+.hero h1 { font-size: 2rem; animation: aparecer 1s ease both; }
+.hero p { animation: aparecer 1s ease 0.3s both; }
+.hero .btn { animation: aparecer 1s ease 0.6s both; }
+.hero-pagina { padding: 3rem 0; }
+
+/* ---------- Tarjetas ---------- */
+.tarjeta {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 1.5rem;
+  height: 100%;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.tarjeta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+.icono { font-size: 2.5rem; display: inline-block; animation: flotar 3s ease-in-out infinite; }
+
+/* ---------- Contadores ---------- */
+.contador { font-size: 2.5rem; font-weight: 800; color: var(--amarillo); }
+
+/* ---------- Botones ---------- */
+.btn-av { background: var(--amarillo); color: #1c1c1c; font-weight: 700; border: none; }
+.btn-av:hover { background: #d9a304; color: #000; transform: scale(1.05); }
+.btn { transition: transform 0.2s, background 0.2s; }
+
+/* ---------- Carrusel ---------- */
+.slide-img {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+  color: #fff;
+}
+.slide-1 { background: linear-gradient(135deg, #1b5e3b, #4caf50); }
+.slide-2 { background: linear-gradient(135deg, #0d6e8a, #5ec2d6); }
+.slide-3 { background: linear-gradient(135deg, #8a5a0d, #e0a63a); }
+
+/* ---------- Widget del clima ---------- */
+.clima-box {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-left: 6px solid var(--amarillo);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+.clima-temp { font-size: 3rem; font-weight: 800; color: var(--verde); }
+
+/* ---------- Galería ---------- */
+.galeria-item {
+  height: 170px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 3rem;
+  cursor: pointer;
+  transition: transform 0.3s, filter 0.3s;
+}
+.galeria-item span { font-size: 0.9rem; margin-top: 0.4rem; }
+.galeria-item:hover { transform: scale(1.05) rotate(-1deg); filter: brightness(1.15); }
+.g-protectora { background: linear-gradient(135deg, #0d6e8a, #5ec2d6); }
+.g-maderable { background: linear-gradient(135deg, #1b5e3b, #4caf50); }
+.g-frutal { background: linear-gradient(135deg, #8a5a0d, #e0a63a); }
+.galeria-oculta { display: none; }
+
+/* ---------- Formulario ---------- */
+.form-control, .form-select {
+  background: var(--tarjeta);
+  color: var(--texto);
+  border-color: var(--borde);
+}
+.form-control:focus { background: var(--tarjeta); color: var(--texto); }
+.accordion-item, .accordion-button, .modal-content {
+  background: var(--tarjeta);
+  color: var(--texto);
+}
+.accordion-button:not(.collapsed) { background: var(--verde-claro); color: var(--verde); }
+
+/* ---------- Línea de tiempo ---------- */
+.linea-tiempo { border-left: 4px solid var(--verde); padding-left: 1.2rem; }
+.linea-tiempo .hito { margin-bottom: 1.5rem; position: relative; }
+.linea-tiempo .hito::before {
+  content: "";
+  position: absolute;
+  left: -1.7rem; top: 0.3rem;
+  width: 14px; height: 14px;
+  background: var(--amarillo);
+  border-radius: 50%;
+}
+
+/* ---------- Pie de página ---------- */
+footer { background: var(--verde-oscuro); color: #fff; padding: 2rem 0 1rem; }
+footer a { color: var(--amarillo); text-decoration: none; }
+
+/* ---------- Botón de preferencias (tema y tamaño de letra) ---------- */
+.btn-pref { border: 1px solid #fff; color: #fff; background: transparent; }
+.btn-pref:hover { background: rgba(255, 255, 255, 0.2); color: #fff; }
+
+/* ---------- Animaciones CSS ---------- */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(25px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes flotar {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+/* ---------- Pantallas medianas y grandes ---------- */
+@media (min-width: 768px) {
+  .hero { padding: 6rem 0; }
+  .hero h1 { font-size: 3rem; }
+  .slide-img { height: 360px; }
+  .galeria-item { height: 200px; }
+}
+@media (min-width: 992px) {
+  section { padding: 4.5rem 0; }
+}
+
+/* Respeta a quienes prefieren menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
