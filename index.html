@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Amazonía Viva Putumayo: ONG de conservación y ecoturismo comunitario en Mocoa, Putumayo.">
+  <title>Amazonía Viva Putumayo | Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-av navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">🌿 Amazonía Viva</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item ms-lg-3 d-flex gap-1 mt-2 mt-lg-0">
+              <button id="btnLetraMenos" class="btn btn-sm btn-pref" aria-label="Reducir letra">A-</button>
+              <button id="btnLetraMas" class="btn btn-sm btn-pref" aria-label="Aumentar letra">A+</button>
+              <button id="btnTema" class="btn btn-sm btn-pref" aria-label="Cambiar tema">🌙</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PORTADA -->
+    <section class="hero">
+      <div class="container">
+        <h1>Cuidamos la selva, caminamos con la comunidad</h1>
+        <p class="lead mb-4">Somos una ONG de Mocoa, Putumayo, que une la conservación de la Amazonía con el ecoturismo comunitario.</p>
+        <a href="proyectos.html" class="btn btn-av btn-lg me-2">Conoce nuestros proyectos</a>
+        <a href="contacto.html" class="btn btn-outline-light btn-lg">Súmate</a>
+      </div>
+    </section>
+
+    <!-- CIFRAS (contadores animados) -->
+    <section class="bg-alt">
+      <div class="container">
+        <div class="row text-center g-4">
+          <div class="col-6 col-md-3 reveal">
+            <div class="contador" data-meta="1200">0</div>
+            <p class="mb-0">Hectáreas protegidas</p>
+          </div>
+          <div class="col-6 col-md-3 reveal">
+            <div class="contador" data-meta="45">0</div>
+            <p class="mb-0">Familias vinculadas</p>
+          </div>
+          <div class="col-6 col-md-3 reveal">
+            <div class="contador" data-meta="8000">0</div>
+            <p class="mb-0">Árboles sembrados</p>
+          </div>
+          <div class="col-6 col-md-3 reveal">
+            <div class="contador" data-meta="12">0</div>
+            <p class="mb-0">Rutas de ecoturismo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARRUSEL -->
+    <section>
+      <div class="container">
+        <h2 class="text-center text-verde mb-4 reveal">Lo que hacemos</h2>
+        <div id="carruselInicio" class="carousel slide carousel-dark reveal" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-label="Diapositiva 1"></button>
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+          </div>
+          <div class="carousel-inner rounded-4 overflow-hidden">
+            <div class="carousel-item active">
+              <div class="slide-img slide-1">🌳</div>
+              <div class="carousel-caption d-block bg-dark bg-opacity-50 rounded">
+                <h5>Reforestación</h5>
+                <p class="d-none d-md-block">Sembramos especies nativas en las riberas del río Mocoa.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="slide-img slide-2">🛶</div>
+              <div class="carousel-caption d-block bg-dark bg-opacity-50 rounded">
+                <h5>Ecoturismo comunitario</h5>
+                <p class="d-none d-md-block">Rutas guiadas por las mismas familias campesinas e indígenas.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="slide-img slide-3">📚</div>
+              <div class="carousel-caption d-block bg-dark bg-opacity-50 rounded">
+                <h5>Educación ambiental</h5>
+                <p class="d-none d-md-block">Talleres en colegios y veredas del Putumayo.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIMA (API externa) -->
+    <section class="bg-alt">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6 reveal">
+            <h2 class="text-verde">Planea tu visita</h2>
+            <p>Mocoa es una ciudad cálida y lluviosa, puerta de entrada a la Amazonía. Antes de venir, consulta el clima actual para saber qué llevar en tu mochila.</p>
+            <a href="contacto.html" class="btn btn-av">Reserva una ruta</a>
+          </div>
+          <div class="col-md-6 reveal">
+            <div class="clima-box">
+              <h3 class="h5">🌤️ Clima actual en Mocoa</h3>
+              <div id="clima" aria-live="polite"><p class="mb-0">Cargando clima…</p></div>
+              <small class="text-muted">Datos: Open-Meteo</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALORES -->
+    <section>
+      <div class="container">
+        <h2 class="text-center text-verde mb-4 reveal">Nuestros valores</h2>
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <article class="tarjeta text-center">
+              <div class="icono">🌎</div>
+              <h3 class="h5">Sostenibilidad</h3>
+              <p class="mb-0">Cada actividad deja la selva en mejor estado de como la encontramos.</p>
+            </article>
+          </div>
+          <div class="col-md-4 reveal">
+            <article class="tarjeta text-center">
+              <div class="icono">🤝</div>
+              <h3 class="h5">Comunidad</h3>
+              <p class="mb-0">Los ingresos del turismo se quedan en las familias de las veredas.</p>
+            </article>
+          </div>
+          <div class="col-md-4 reveal">
+            <article class="tarjeta text-center">
+              <div class="icono">🔬</div>
+              <h3 class="h5">Conocimiento</h3>
+              <p class="mb-0">Unimos el saber ancestral con el monitoreo científico de la biodiversidad.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <h3 class="h6">🌿 Amazonía Viva Putumayo</h3>
+          <p class="small mb-0">ONG de conservación y ecoturismo comunitario.</p>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h6">Enlaces</h3>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h6">Contacto</h3>
+          <p class="small mb-0">📍 Mocoa, Putumayo<br>✉️ contacto@amazoniaviva.example</p>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">© <span id="anio"></span> Amazonía Viva Putumayo (organización ficticia para fines académicos).</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
