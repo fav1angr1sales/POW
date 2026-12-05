@@ -58,3 +58,8 @@ Es un sitio estático, así que cualquiera de estas opciones gratuitas sirve. Ni
 ## Autores
 
 Equipo de 4–5 estudiantes (completar con los nombres del grupo).
+
+## Autores y despliegue
+- Integrantes: Damian Burbano y Favian Grisales (github.com/fav1angr1sales)
+- Repositorio: https://github.com/fav1angr1sales/POW.git
+- Sitio en línea: https://amazonia-viva-eta.vercel.app

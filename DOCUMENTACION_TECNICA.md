@@ -89,3 +89,8 @@ Respuesta usada: `current.temperature_2m`, `relative_humidity_2m`, `wind_speed_1
 - [ ] Los filtros y el modal de la galería funcionan
 - [ ] El clima carga con internet y muestra mensaje sin internet
 - [ ] El tema oscuro y el tamaño de letra se mantienen al cambiar de página
+
+## Autores y despliegue
+- Integrantes: Damian Burbano y Favian Grisales (github.com/fav1angr1sales)
+- Repositorio: https://github.com/fav1angr1sales/POW.git
+- Sitio en línea: https://amazonia-viva-eta.vercel.app
