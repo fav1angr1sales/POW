@@ -176,8 +176,7 @@ function iniciarGaleria() {
         document.getElementById("modalTitulo").textContent = item.dataset.titulo;
         document.getElementById("modalTexto").textContent = item.dataset.texto;
         const visual = document.getElementById("modalVisual");
-        visual.className = "galeria-item " + item.dataset.clase;
-        visual.innerHTML = item.dataset.emoji;
+        visual.className = "galeria-item galeria-modal-box " + item.dataset.clase; visual.innerHTML = `<img src="${item.dataset.imagen}" alt="${item.dataset.titulo}" class="galeria-modal-img"><span>${item.dataset.titulo}</span>`;
         new bootstrap.Modal(modal).show();
       });
     });
