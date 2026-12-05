@@ -1,7 +1,7 @@
-/* ==========================================================
-   Amazonía Viva Putumayo - Hoja de estilos personalizada
+﻿/* ==========================================================
+   AmazonÃ­a Viva Putumayo - Hoja de estilos personalizada
    Enfoque mobile-first: estilos base para celular y
-   @media (min-width) para pantallas más grandes.
+   @media (min-width) para pantallas mÃ¡s grandes.
    ========================================================== */
 
 /* ---------- Variables de color (tema claro) ---------- */
@@ -120,7 +120,7 @@ section { padding: 3rem 0; }
 }
 .clima-temp { font-size: 3rem; font-weight: 800; color: var(--verde); }
 
-/* ---------- Galería ---------- */
+/* ---------- GalerÃ­a ---------- */
 .galeria-item {
   height: 170px;
   border-radius: 12px;
@@ -154,7 +154,7 @@ section { padding: 3rem 0; }
 }
 .accordion-button:not(.collapsed) { background: var(--verde-claro); color: var(--verde); }
 
-/* ---------- Línea de tiempo ---------- */
+/* ---------- LÃ­nea de tiempo ---------- */
 .linea-tiempo { border-left: 4px solid var(--verde); padding-left: 1.2rem; }
 .linea-tiempo .hito { margin-bottom: 1.5rem; position: relative; }
 .linea-tiempo .hito::before {
@@ -166,11 +166,11 @@ section { padding: 3rem 0; }
   border-radius: 50%;
 }
 
-/* ---------- Pie de página ---------- */
+/* ---------- Pie de pÃ¡gina ---------- */
 footer { background: var(--verde-oscuro); color: #fff; padding: 2rem 0 1rem; }
 footer a { color: var(--amarillo); text-decoration: none; }
 
-/* ---------- Botón de preferencias (tema y tamaño de letra) ---------- */
+/* ---------- BotÃ³n de preferencias (tema y tamaÃ±o de letra) ---------- */
 .btn-pref { border: 1px solid #fff; color: #fff; background: transparent; }
 .btn-pref:hover { background: rgba(255, 255, 255, 0.2); color: #fff; }
 
@@ -202,3 +202,5 @@ footer a { color: var(--amarillo); text-decoration: none; }
   * { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+
