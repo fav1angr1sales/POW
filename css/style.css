@@ -1,5 +1,5 @@
 /* ==========================================================
-   Semillas del Putumayo - Hoja de estilos personalizada
+   Amazonía Viva Putumayo - Hoja de estilos personalizada
    Enfoque mobile-first: estilos base para celular y
    @media (min-width) para pantallas más grandes.
    ========================================================== */
@@ -135,9 +135,10 @@ section { padding: 3rem 0; }
 }
 .galeria-item span { font-size: 0.9rem; margin-top: 0.4rem; }
 .galeria-item:hover { transform: scale(1.05) rotate(-1deg); filter: brightness(1.15); }
-.g-protectora { background: linear-gradient(135deg, #0d6e8a, #5ec2d6); }
-.g-maderable { background: linear-gradient(135deg, #1b5e3b, #4caf50); }
-.g-frutal { background: linear-gradient(135deg, #8a5a0d, #e0a63a); }
+.g-rio { background: linear-gradient(135deg, #0d6e8a, #5ec2d6); }
+.g-selva { background: linear-gradient(135deg, #1b5e3b, #4caf50); }
+.g-comunidad { background: linear-gradient(135deg, #8a5a0d, #e0a63a); }
+.g-fauna { background: linear-gradient(135deg, #6a1b9a, #ba68c8); }
 .galeria-oculta { display: none; }
 
 /* ---------- Formulario ---------- */

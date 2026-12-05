@@ -1,5 +1,5 @@
 /* ==========================================================
-   Semillas del Putumayo - Lógica en JavaScript
+   Amazonía Viva Putumayo - Lógica en JavaScript
    Cada bloque revisa si el elemento existe en la página,
    así un solo archivo sirve para las 5 páginas.
    ========================================================== */
@@ -8,7 +8,7 @@
 
 /* ---------- 1. Preferencias guardadas (localStorage) ---------- */
 // Clave bajo la que se guardan las preferencias del usuario
-const CLAVE_PREFS = "semillas_prefs";
+const CLAVE_PREFS = "amazoniaViva_prefs";
 
 // Lee las preferencias; si no hay, devuelve valores por defecto
 function leerPrefs() {
@@ -65,7 +65,6 @@ document.addEventListener("DOMContentLoaded", () => {
   iniciarClima();
   iniciarGaleria();
   iniciarFormulario();
-  iniciarAdopcion();
 });
 
 function cambiarLetra(delta) {
@@ -229,7 +228,7 @@ function iniciarFormulario() {
   });
 
   // Recordar el nombre y correo del usuario (preferencia local)
-  const guardado = JSON.parse(localStorage.getItem("semillas_contacto") || "{}");
+  const guardado = JSON.parse(localStorage.getItem("amazoniaViva_contacto") || "{}");
   if (guardado.nombre) nombre.value = guardado.nombre;
   if (guardado.correo) correo.value = guardado.correo;
 
@@ -246,7 +245,7 @@ function iniciarFormulario() {
     }
 
     // Guardamos nombre y correo para la próxima visita
-    localStorage.setItem("semillas_contacto",
+    localStorage.setItem("amazoniaViva_contacto",
       JSON.stringify({ nombre: nombre.value.trim(), correo: correo.value.trim() }));
 
     // Como el sitio es estático (sin servidor), simulamos el envío
@@ -258,52 +257,4 @@ function iniciarFormulario() {
     contador.textContent = "0 / 500";
     [mensaje, telefono, acepto].forEach((c) => c.classList.remove("is-valid", "is-invalid"));
   });
-}
-
-/* ---------- 7. Adopta un árbol (se guarda en localStorage) ---------- */
-function iniciarAdopcion() {
-  const form = document.getElementById("formAdopta");
-  if (!form) return;
-
-  const CLAVE = "semillas_arboles";
-  const nombre = document.getElementById("adNombre");
-  const especie = document.getElementById("adEspecie");
-  const lista = document.getElementById("listaArboles");
-  const total = document.getElementById("totalArboles");
-
-  const leer = () => {
-    try { return JSON.parse(localStorage.getItem(CLAVE)) || []; }
-    catch (e) { return []; }
-  };
-
-  // Dibuja la lista de árboles adoptados
-  function mostrar() {
-    const arboles = leer();
-    total.textContent = arboles.length;
-    lista.innerHTML = arboles.length
-      ? arboles.map((a) => `<li class="list-group-item">🌳 <strong>${a.especie}</strong> · ${a.nombre} · ${a.fecha}</li>`).join("")
-      : "<li class='list-group-item'>Aún no has adoptado ningún árbol.</li>";
-  }
-
-  form.addEventListener("submit", (evento) => {
-    evento.preventDefault();
-    const valido = nombre.value.trim().length >= 3;
-    nombre.classList.toggle("is-invalid", !valido);
-    if (!valido) return;
-    const arboles = leer();
-    arboles.push({
-      nombre: nombre.value.trim(),
-      especie: especie.value,
-      fecha: new Date().toLocaleDateString("es-CO")
-    });
-    localStorage.setItem(CLAVE, JSON.stringify(arboles));
-    mostrar();
-  });
-
-  document.getElementById("btnLimpiar").addEventListener("click", () => {
-    localStorage.removeItem(CLAVE);
-    mostrar();
-  });
-
-  mostrar();
 }

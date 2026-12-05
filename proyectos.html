@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Proyectos de reforestación, ecoturismo y educación ambiental de Amazonía Viva Putumayo.">
+  <title>Amazonía Viva Putumayo | Proyectos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-av navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">🌿 Amazonía Viva</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active" href="proyectos.html">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item ms-lg-3 d-flex gap-1 mt-2 mt-lg-0">
+              <button id="btnLetraMenos" class="btn btn-sm btn-pref" aria-label="Reducir letra">A-</button>
+              <button id="btnLetraMas" class="btn btn-sm btn-pref" aria-label="Aumentar letra">A+</button>
+              <button id="btnTema" class="btn btn-sm btn-pref" aria-label="Cambiar tema">🌙</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-pagina">
+      <div class="container">
+        <h1>Nuestros proyectos</h1>
+        <p class="lead mb-0">Tres líneas de trabajo que se complementan entre sí.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="row g-4">
+
+          <div class="col-md-4 reveal">
+            <article class="tarjeta">
+              <div class="icono">🌱</div>
+              <h2 class="h4">Raíces del Río</h2>
+              <p><strong>Reforestación.</strong> Siembra de especies nativas en las riberas de los ríos Mocoa, Sangoyaco y Mulato para reducir el riesgo de crecientes.</p>
+              <ul class="small">
+                <li>8.000 árboles sembrados</li>
+                <li>Viveros comunitarios en 4 veredas</li>
+              </ul>
+              <button class="btn btn-av btn-sm" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+                      data-titulo="Raíces del Río" data-detalle="Participa en jornadas de siembra los últimos sábados de cada mes. Incluye refrigerio, herramientas y certificado de voluntariado. Punto de encuentro: parque principal de Mocoa a las 7:00 a. m.">Ver más</button>
+            </article>
+          </div>
+
+          <div class="col-md-4 reveal">
+            <article class="tarjeta">
+              <div class="icono">🥾</div>
+              <h2 class="h4">Rutas con Sentido</h2>
+              <p><strong>Ecoturismo.</strong> Senderos guiados por familias de las veredas hacia cascadas, miradores y fincas agroecológicas.</p>
+              <ul class="small">
+                <li>12 rutas disponibles</li>
+                <li>45 familias vinculadas</li>
+              </ul>
+              <button class="btn btn-av btn-sm" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+                      data-titulo="Rutas con Sentido" data-detalle="Las rutas van de 2 a 6 horas según dificultad. Grupos máximo de 12 personas para reducir el impacto. Se reserva con 3 días de anticipación desde la página de contacto.">Ver más</button>
+            </article>
+          </div>
+
+          <div class="col-md-4 reveal">
+            <article class="tarjeta">
+              <div class="icono">🎒</div>
+              <h2 class="h4">Aula Selva</h2>
+              <p><strong>Educación ambiental.</strong> Talleres en colegios y veredas sobre biodiversidad, manejo de residuos y cambio climático.</p>
+              <ul class="small">
+                <li>20 instituciones visitadas</li>
+                <li>Material didáctico gratuito</li>
+              </ul>
+              <button class="btn btn-av btn-sm" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+                      data-titulo="Aula Selva" data-detalle="Los docentes pueden solicitar un taller escribiéndonos desde la página de contacto. Cada taller dura dos horas y se adapta a primaria o bachillerato.">Ver más</button>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLA DE RUTAS -->
+    <section class="bg-alt">
+      <div class="container">
+        <h2 class="text-verde mb-4 reveal">Rutas de ecoturismo</h2>
+        <div class="table-responsive reveal">
+          <table class="table table-hover align-middle">
+            <caption>Valores de referencia (ficticios) por persona.</caption>
+            <thead>
+              <tr><th scope="col">Ruta</th><th scope="col">Duración</th><th scope="col">Dificultad</th><th scope="col">Precio</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Cascada del Fin del Mundo</td><td>5 h</td><td><span class="badge bg-warning text-dark">Media</span></td><td>$60.000</td></tr>
+              <tr><td>Mirador del Piedemonte</td><td>3 h</td><td><span class="badge bg-success">Fácil</span></td><td>$40.000</td></tr>
+              <tr><td>Sendero Río Mulato</td><td>6 h</td><td><span class="badge bg-danger">Alta</span></td><td>$80.000</td></tr>
+              <tr><td>Finca agroecológica y cacao</td><td>2 h</td><td><span class="badge bg-success">Fácil</span></td><td>$35.000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- LLAMADO A LA ACCIÓN -->
+    <section>
+      <div class="container text-center reveal">
+        <h2 class="text-verde">¿Quieres apoyar un proyecto?</h2>
+        <p>Puedes ser voluntario, reservar una ruta o apadrinar un árbol.</p>
+        <a href="contacto.html" class="btn btn-av btn-lg">Escríbenos</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE PROYECTO (se llena con JavaScript) -->
+  <div class="modal fade" id="modalProyecto" tabindex="-1" aria-labelledby="modalProyectoTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalProyectoTitulo"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body" id="modalProyectoTexto"></div>
+        <div class="modal-footer">
+          <a href="contacto.html" class="btn btn-av">Quiero participar</a>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <h3 class="h6">🌿 Amazonía Viva Putumayo</h3>
+          <p class="small mb-0">ONG de conservación y ecoturismo comunitario.</p>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h6">Enlaces</h3>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h6">Contacto</h3>
+          <p class="small mb-0">📍 Mocoa, Putumayo<br>✉️ contacto@amazoniaviva.example</p>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">© <span id="anio"></span> Amazonía Viva Putumayo (organización ficticia para fines académicos).</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Llena el modal con los datos del botón que lo abrió (evento de Bootstrap)
+    document.getElementById("modalProyecto").addEventListener("show.bs.modal", function (evento) {
+      const boton = evento.relatedTarget;
+      document.getElementById("modalProyectoTitulo").textContent = boton.dataset.titulo;
+      document.getElementById("modalProyectoTexto").textContent = boton.dataset.detalle;
+    });
+  </script>
+</body>
+</html>
