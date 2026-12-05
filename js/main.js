@@ -257,3 +257,90 @@ function iniciarFormulario() {
     [mensaje, telefono, acepto].forEach((c) => c.classList.remove("is-valid", "is-invalid"));
   });
 }
+
+/* ---------- Semilla de Amazonía: Adoptar un árbol ---------- */
+(function initAdoptarArbol() {
+  const form = document.getElementById('formAdoptarArbol');
+  if (!form) return;
+
+  const STORAGE_KEY = 'amazonia_viva_adopciones';
+  const inputNombre = document.getElementById('adoptanteNombre');
+  const selectEspecie = document.getElementById('especieArbol');
+  const inputCantidad = document.getElementById('cantidadArboles');
+  const inputDedicatoria = document.getElementById('dedicatoriaArbol');
+  const contadorEl = document.getElementById('contadorAdopciones');
+  const resultadoEl = document.getElementById('resultadoAdopcion');
+
+  function leerAdopciones() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function actualizarContador() {
+    if (!contadorEl) return;
+    const lista = leerAdopciones();
+    const totalArboles = lista.reduce((acc, item) => acc + (Number(item.cantidad) || 0), 0);
+    contadorEl.textContent = `${totalArboles} ${totalArboles === 1 ? 'árbol adoptado' : 'árboles adoptados'} (${lista.length} ${lista.length === 1 ? 'registro' : 'registros'})`;
+  }
+
+  actualizarContador();
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const nombre = (inputNombre?.value || '').trim();
+    const cantidad = Number(inputCantidad?.value || 0);
+    const especie = selectEspecie?.value || 'Cedro rosado';
+    const dedicatoria = (inputDedicatoria?.value || '').trim();
+
+    let valido = true;
+
+    if (inputNombre) {
+      if (!nombre) {
+        inputNombre.classList.add('is-invalid');
+        valido = false;
+      } else {
+        inputNombre.classList.remove('is-invalid');
+      }
+    }
+
+    if (inputCantidad) {
+      if (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 50) {
+        inputCantidad.classList.add('is-invalid');
+        valido = false;
+      } else {
+        inputCantidad.classList.remove('is-invalid');
+      }
+    }
+
+    if (!valido) return;
+
+    const codigo = `SEM-${Math.floor(100000 + Math.random() * 900000)}`;
+    const registro = {
+      codigo,
+      nombre,
+      especie,
+      cantidad,
+      dedicatoria,
+      fecha: new Date().toISOString(),
+    };
+
+    const lista = leerAdopciones();
+    lista.push(registro);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(lista));
+    actualizarContador();
+
+    if (resultadoEl) {
+      resultadoEl.classList.remove('d-none');
+      resultadoEl.innerHTML = `<strong>¡Adopción registrada (${codigo})!</strong> Gracias, <strong>${nombre}</strong>, por adoptar <strong>${cantidad}</strong> ${cantidad === 1 ? 'árbol' : 'árboles'} de <strong>${especie}</strong> para el programa <em>Semilla de Amazonía</em> en Mocoa, Putumayo.${dedicatoria ? ` Dedicatoria: “${dedicatoria}”.` : ''}`;
+    }
+
+    form.reset();
+    if (inputCantidad) inputCantidad.value = '1';
+  });
+})();
